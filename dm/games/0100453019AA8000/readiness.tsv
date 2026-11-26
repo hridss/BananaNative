@@ -1,0 +1,4 @@
+# Early combat was reported by the device owner; later progression is untested.
+# Keep the experimental designation while the open issues in README.md remain.
+status	bring-up
+degraded	ram_gib	14	Memory: only a 16 GB device has been tested; lower-memory devices are unverified
