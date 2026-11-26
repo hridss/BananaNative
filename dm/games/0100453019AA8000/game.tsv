@@ -1,0 +1,27 @@
+# Xenoblade Chronicles X: Definitive Edition 2.0.0 (Switch 1, SDK 19.3.2).
+# Android experimental support; exact-build evidence and provenance in README.md.
+title_id	0100453019AA8000
+program_id	0100453019AA8000
+name	Xenoblade Chronicles X: Definitive Edition
+ipa	XenobladeChroniclesXDefinitiveEdition.ipa
+app_category	public.app-category.role-playing-games
+pad_layout	full
+
+build	v196608	2.0.0	main=ec4ed46bbc4a9ebbe7ce0af7a4a8ebbc	subsdk0=99f9fc3860de320166ad07a6442a64f4	sdk=cff74470477c5fc65bb2538fd4a72441
+package	v196608
+shader_versions	v196608
+modules	main subsdk0 sdk
+romfs_marker	sts.ard
+zip_store	.ard:.arh:.pck:.webm:.metallib
+
+# This layout requires the atomically matched allocator adaptation in patches.py.
+mem_reserve	0x140000000
+mem_alias	0x118000000
+mem_stack	0x10000000
+app_pool	0xCD500000
+sys_resource	0x2000000
+mem_map_limit	on
+depth_mode	gl
+
+shader_groups	/movie/=movie /sound/=sound
+shader_note	Xenoblade Chronicles X 2.0.0 experimental Android shaders

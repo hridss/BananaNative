@@ -35,6 +35,19 @@ Back to the [guides](README.md).
 - **Known problems:** the frame rate; little tested beyond that. A white scene was seen on the system driver.
 - Details for contributors: [its game note](../../dm/games/0400380020056000/README.md).
 
+## Xenoblade Chronicles X: Definitive Edition (`0100453019AA8000`)
+
+- **Version:** 2.0.0, update `v196608`; other builds are not validated.
+- **State:** the title and opening movie run at about 30 fps on the tested
+  16 GB HONOR HES-W00 / Adreno 840 tablet. The owner reports working early
+  combat; mid- and late-game progression and save/load integrity are untested.
+- **Drivers:** the system driver shows flickering on the title's mech and
+  ground. Turnip T30 reaches the title; an early driver crash was not reproduced
+  in the owner's later repeated-entry tests. Flicker resolution remains unconfirmed.
+- **First Prepare:** the 22,838 Maxwell shaders need preparing before Play;
+  this program cannot use the NVN2 run-time shader layer.
+- Details for contributors: [its game note](../../dm/games/0100453019AA8000/README.md).
+
 ## How to help
 
 - **Play and report.** Open an issue ([Troubleshooting](troubleshooting.md#opening-an-issue)) with the log (**Share
