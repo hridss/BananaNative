@@ -224,6 +224,7 @@ DM_NRO_DIR	developer	Diagnostics			text			both
 DM_NUP_CACHE_MB	developer	Diagnostics			text			both							
 DM_NUP_DISK_MB	developer	Diagnostics			text			both							
 DM_NUP_FD	developer	Diagnostics			text			both							
+DM_NUP_STAT_S	developer	Diagnostics			text			both							
 DM_NVN_ALLOCPROF	internal	Diagnostics			text			both						Mac or iOS only	
 DM_NVN_API	developer	Graphics			text			both							
 DM_NVN_BARRIER	developer	Graphics			text			both							
@@ -514,9 +515,19 @@ DM_TOUCH_HAPTICS	developer	Input			text			both
 DM_TOUCH_LOG	developer	Diagnostics			text			both							
 DM_TZ	developer	Game			text			both							
 DM_UDC_SELFTEST	developer	Diagnostics			text			both							
+DM_UE_COARSER_MESHES	developer	Game			text			both							
+DM_UE_DYNRES_MIN	developer	Game			text			both							
 DM_UE_FREE_CHECK	developer	Diagnostics			text			both							
+DM_UE_LIGHT_DISTANCE	developer	Game			text			both							
+DM_UE_LOD_SCALE	developer	Game			text			both							
+DM_UE_RES_FLOOR_50	developer	Game			text			both							
+DM_UE_RES_FLOOR_67	developer	Game			text			both							
+DM_UE_RES_FLOOR_83	developer	Game			text			both							
 DM_UE_SHADERS	developer	Diagnostics			text			both							
+DM_UE_SKEL_LOD	developer	Game			text			both							
+DM_UE_TAAU	developer	Game			text			both							
 DM_UE_TEXTURE_POOL	internal	Memory			text			both						Mac or iOS only	
+DM_UE_TRANSLUCENT_VOLUME_OFF	developer	Game			text			both							
 DM_USER	developer	Game			text			both							
 DM_USERS	developer	Game			text			both							
 DM_VK_ADPF	developer	Graphics			text			both							
@@ -602,6 +613,7 @@ DM_VK_GPL_GIVEUP	developer	Graphics			text			both
 DM_VK_GPL_PROBE	developer	Diagnostics			text			both							
 DM_VK_GPUPROF	developer	Diagnostics			text			both							
 DM_VK_GPUPROF_LIST	developer	Diagnostics			text			both							
+DM_VK_GPUPROF_PSTATS	developer	Diagnostics			text			both							
 DM_VK_GPUPROF_SPLIT	developer	Diagnostics			text			both							
 DM_VK_GPU_FLOOR	developer	Graphics			text			both							
 DM_VK_GPU_FLOOR_ADPF	developer	Graphics			text			both							
@@ -650,6 +662,7 @@ DM_VK_IND_PEEK_LINES	developer	Diagnostics			text			both
 DM_VK_INSTANCE	advanced	Performance	Instanced draws		toggle			game		Game settings > Instanced draws					
 DM_VK_INSTANCE_FAST	developer	Diagnostics			text			both							
 DM_VK_KGSL_FILTER	developer	Graphics			text			both							
+DM_VK_KGSL_PERF	developer	Diagnostics			text			both							
 DM_VK_LAYER	advanced	Graphics	Shaders while playing		toggle			game		Game settings > Shaders while playing					
 DM_VK_LAYER_DIR	internal	Graphics			text			both						set by the launcher	
 DM_VK_LAYER_DROP	developer	Graphics			text			both							
@@ -745,11 +758,14 @@ DM_VK_PROF	developer	Diagnostics			text			both
 DM_VK_PRUNE_MS	developer	Graphics			text			both							
 DM_VK_PSO_ASYNC	advanced	Performance	Background pipelines		toggle			game		Game settings > Background pipelines					
 DM_VK_PSO_FAIR_MS	developer	Performance			text			both							
+DM_VK_PSO_ISA	developer	Diagnostics			text			both							
 DM_VK_PSO_ORDER	developer	Performance			text			both							
 DM_VK_PSO_SLOTS	developer	Performance			text		1 with Turnip, 4 with other drivers	both							
+DM_VK_PSO_STATS	developer	Diagnostics			text			both							
 DM_VK_PUSH_DEDUP	developer	Graphics			text			both							
 DM_VK_PUSH_DELTA	developer	Diagnostics			text			both							
 DM_VK_QS_TRACE	developer	Diagnostics			text			both							
+DM_VK_QS_TRACE_DUMP	developer	Diagnostics			text			both							
 DM_VK_QUAD_IND	developer	Graphics			text			both							
 DM_VK_RAM_SAVER	developer	Memory			text			both							
 DM_VK_RANGE_WATCH	developer	Diagnostics			text			both							
@@ -769,6 +785,7 @@ DM_VK_RP_AREA	developer	Graphics			text			both
 DM_VK_RP_SHARED	developer	Graphics			text			both							
 DM_VK_RT_LOG	developer	Diagnostics			text			both							
 DM_VK_RT_LOG_LINES	developer	Diagnostics			text			both							
+DM_VK_SAMP_SLOTS	developer	Diagnostics			text			both							
 DM_VK_SB_PEEK	developer	Diagnostics			text			both							
 DM_VK_SB_PEEK_AT	developer	Diagnostics			text			both							
 DM_VK_SB_PEEK_FROM	developer	Diagnostics			text			both							
@@ -854,6 +871,7 @@ DM_VK_ZLOG_MIN	developer	Diagnostics			text			both
 DM_VK_ZSHARE	developer	Graphics			text			both							
 DM_VK_ZSHARE_MAX_MB	developer	Graphics			text		No limit with Turnip, 32 MiB with other drivers	both							
 DM_VK_ZSHARE_MB	developer	Graphics			text			both							
+DM_VK_ZS_SPLIT	developer	Packing			text			both							
 DM_VSYNC_HZ	developer	Game			text			both							
 DM_WATCH	developer	Diagnostics			text			both							
 DM_WATCH_SAMPLE	internal	Diagnostics			text			both						Mac or iOS only	
