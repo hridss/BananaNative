@@ -268,8 +268,9 @@
     <string name="game_enter_text">Wpisz tekst</string>
     <string name="game_extra_environment">Dodatkowe środowisko</string>
     <string name="game_for_this_game_only_default">Tylko dla tej gry. Domyślnie według Ustawień.</string>
-    <string name="game_frame_generation_lossless_scaling_yo">Generowanie klatek (Lossless Scaling, twój własny Lossless.dll)</string>
-    <string name="game_frame_generation_lsfg">Generowanie klatek (LSFG)</string>
+    <string name="game_fg_native">Native FG</string>
+    <string name="game_fg_lsfg">LSFG</string>
+    <string name="game_fg_native_help">Wbudowane generowanie klatek dla gier, które dostarczają wektory ruchu i głębię, z wysoką jakością obrazu. Gry bez obsługi nadal używają LSFG.</string>
     <string name="game_frames_per_game_frame">Klatek na klatkę gry</string>
     <string name="game_full">" (pełny)"</string>
     <string name="game_full_game_speed">Pełna prędkość gry</string>
@@ -827,6 +828,7 @@
     <string name="game_applies_from_the_next_frame">Działa od następnej klatki, zapamiętane dla tej gry (to samo ustawienie co Ustawienia gry › Skaler).</string>
     <string name="game_applies_from_the_next_frame_2">Działa od następnej klatki, zapamiętane dla tej gry (to samo ustawienie co Ustawienia gry › Skalowanie ekranu).</string>
     <string name="game_applies_at_the_next_start">Zadziała od następnego uruchomienia (to uruchomienie nie przyjmuje zmian na żywo: DM_CTL jest wyłączone).</string>
+    <string name="game_restart_for_fg_stability">Uruchom grę ponownie, aby generowanie klatek działało najstabilniej.</string>
     <string name="game_applies_at_once_kept_for">Działa od razu, zapamiętane dla tej gry (to samo ustawienie co Ustawienia gry › Zaawansowane).</string>
     <string name="game_shaders_the_game_lacks_are_3">Shadery, których grze brakuje, powstają w trakcie działania. Przełącznik jest podczas gry w: strona gry › Zaawansowane › Shadery (domyślnie włączony; zmiana zadziała od następnego uruchomienia).</string>
     <string name="game_the_game_runs_on_behind">Gra działa dalej za tym panelem; każda zmiana działa od razu i jest zapamiętana, poza oznaczonymi jako od następnego uruchomienia.</string>
@@ -992,7 +994,6 @@
     </plurals>
     <string name="game_recommended_colon">Zalecane: %1$s</string>
     <string name="home_on_n_of_m_items">Włączone · %1$d z %2$d elementów</string>
-    <string name="home_on_multiplier">Włączone · %1$sx</string>
     <string name="game_kept_for_game_resolution">Zapamiętane dla tej gry (to samo ustawienie co Ustawienia gry › Rozdzielczość).</string>
     <string name="game_applies_now_resizes_picture">Działa od razu: gra zmienia rozmiar obrazu w ciągu kilku klatek. Zapamiętane dla tej gry (to samo ustawienie co Ustawienia gry › Rozdzielczość gry).</string>
     <string name="game_fit_keeps_shape_note">Dopasuj zachowuje proporcje gry, Rozciągnij wypełnia ekran; poniżej 100 % obraz jest mniejszy, z czarnym wokół. Działa od razu, zapamiętane dla tej gry.</string>

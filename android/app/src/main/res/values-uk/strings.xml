@@ -268,8 +268,9 @@
     <string name="game_enter_text">Введіть текст</string>
     <string name="game_extra_environment">Додаткові змінні оточення</string>
     <string name="game_for_this_game_only_default">Лише для цієї гри. «За замовчуванням» бере значення з Налаштувань.</string>
-    <string name="game_frame_generation_lossless_scaling_yo">Генерація кадрів (Lossless Scaling, ваш власний Lossless.dll)</string>
-    <string name="game_frame_generation_lsfg">Генерація кадрів (LSFG)</string>
+    <string name="game_fg_native">Native FG</string>
+    <string name="game_fg_lsfg">LSFG</string>
+    <string name="game_fg_native_help">Вбудована генерація кадрів для ігор, що надають вектори руху та глибину, з високою якістю зображення. Ігри без підтримки й надалі використовують LSFG.</string>
     <string name="game_frames_per_game_frame">Кадрів на один ігровий кадр</string>
     <string name="game_full">" (повний)"</string>
     <string name="game_full_game_speed">Повна швидкість гри</string>
@@ -827,6 +828,7 @@
     <string name="game_applies_from_the_next_frame">Застосовується з наступного кадру, зберігається для цієї гри (той самий параметр, що й Налаштування гри › Апскейлер).</string>
     <string name="game_applies_from_the_next_frame_2">Діє з наступного кадру й зберігається для цієї гри (це те саме налаштування, що Налаштування гри › Масштабування екрана).</string>
     <string name="game_applies_at_the_next_start">Застосовується з наступного запуску (цей запуск не приймає змін на льоту: DM_CTL вимкнено).</string>
+    <string name="game_restart_for_fg_stability">Перезапустіть гру, щоб генерація кадрів працювала найстабільніше.</string>
     <string name="game_applies_at_once_kept_for">Застосовується одразу, зберігається для цієї гри (той самий параметр, що й Налаштування гри › Розширені).</string>
     <string name="game_shaders_the_game_lacks_are_3">Шейдери, яких бракує грі, збираються під час її роботи. Перемикач міститься на сторінці гри › Розширені › Шейдери під час гри (увімкнено за замовчуванням; зміна набуває чинності з наступного запуску).</string>
     <string name="game_the_game_runs_on_behind">Гра продовжує працювати за цією панеллю; кожна зміна застосовується одразу та зберігається, окрім позначених для наступного запуску.</string>
@@ -992,7 +994,6 @@
     </plurals>
     <string name="game_recommended_colon">Рекомендовано: %1$s</string>
     <string name="home_on_n_of_m_items">Увімкнено · %1$d із %2$d пунктів</string>
-    <string name="home_on_multiplier">Увімкнено · %1$sx</string>
     <string name="game_kept_for_game_resolution">Збережено для цієї гри (той самий параметр, що й Налаштування гри › Роздільна здатність).</string>
     <string name="game_applies_now_resizes_picture">Застосовується зараз: гра змінює розмір зображення за кілька кадрів. Збережено для цієї гри (той самий параметр, що й Налаштування гри › Роздільна здатність гри).</string>
     <string name="game_fit_keeps_shape_note">«Вписати» зберігає пропорції гри, «Розтягнути» заповнює весь екран; нижче 100 % зображення зменшується з чорними полями навколо. Застосовується зараз і зберігається для цієї гри.</string>
